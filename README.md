@@ -5,7 +5,7 @@ I am a passionate **Data Analyst** dedicated to transforming raw data into actio
 - 🔭 **Currently working on:** System Sentiment Monitoring for Hotel Reviews to help improve customer experience and business strategy.
 - 🌱 **Eager to learn:** Advancing my skills in Machine Learning for Predictive Analytics and staying updated with the latest trends in data science.
 - 💬 **Let’s connect:** I’m always open to discussing SQL queries, Pandas, or data storytelling challenges.
-- 📬 **Contact me:** Reach out via [LinkedIn](https://www.linkedin.com/in/rinaldi-hamzah-253842389/) or [Gmail](mailto:rinaldi.hamzah07@gmail.com) for collaboration, consultation, or just to share ideas!
+- 📬 **Contact me:** Reach out via [LinkedIn](https://www.linkedin.com/in/rinaldi-hamzah-253842389/) or [Gmail](mailto:rinaldihamzah37@gmail.com) for collaboration, consultation, or just to share ideas!
 
 ---
 
